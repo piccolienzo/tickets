@@ -1,0 +1,37 @@
+[
+  {
+    "Id": "6a41588b25188f6f7f08a1c8",
+    "Nombre": "Cobranzas Frontend",
+    "Tipo": "Microservicio Front",
+    "WorkspaceId": "6a41588b25188f6f7f08a1c5",
+    "Descripcion": "Portal web de autogesti\u00F3n de pagos de clientes."
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1c9",
+    "Nombre": "Cobranzas Core API",
+    "Tipo": "Microservicio Back",
+    "WorkspaceId": "6a41588b25188f6f7f08a1c5",
+    "Descripcion": "Servicio backend REST para cobros masivos y APIs bancarias."
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1ca",
+    "Nombre": "Billing Engine",
+    "Tipo": "Monolito",
+    "WorkspaceId": "6a41588b25188f6f7f08a1c6",
+    "Descripcion": "Motor de facturaci\u00F3n mensual masiva por lotes."
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1cb",
+    "Nombre": "DB Facturaci\u00F3n Hist\u00F3rica",
+    "Tipo": "Base de Datos",
+    "WorkspaceId": "6a41588b25188f6f7f08a1c6",
+    "Descripcion": "Tareas de bases de datos relacionales y ejecuciones de scripts SQL."
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1cc",
+    "Nombre": "Admin Portal Web",
+    "Tipo": "Monolito",
+    "WorkspaceId": "6a41588b25188f6f7f08a1c7",
+    "Descripcion": "Consola de administraci\u00F3n interna de permisos y logs."
+  }
+]

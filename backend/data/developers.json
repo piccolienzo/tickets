@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "6a41588b25188f6f7f08a1d0",
+    "Nombre": "Juan P\u00E9rez",
+    "Email": "juan.perez@empresa.com",
+    "CurrentTicketId": "6a41588b25188f6f7f08a1d4"
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1d1",
+    "Nombre": "Mar\u00EDa Rodr\u00EDguez",
+    "Email": "maria.rodriguez@empresa.com",
+    "CurrentTicketId": "6a41588b25188f6f7f08a1d5"
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1d2",
+    "Nombre": "Carlos G\u00F3mez",
+    "Email": "carlos.gomez@empresa.com",
+    "CurrentTicketId": "6a41588b25188f6f7f08a1d6"
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1d3",
+    "Nombre": "Laura L\u00F3pez",
+    "Email": "laura.lopez@empresa.com",
+    "CurrentTicketId": null
+  }
+]

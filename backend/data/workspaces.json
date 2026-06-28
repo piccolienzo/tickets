@@ -1,0 +1,17 @@
+[
+  {
+    "Id": "6a41588b25188f6f7f08a1c5",
+    "Nombre": "Cobranzas",
+    "Descripcion": "Espacio para la gesti\u00F3n de deudas, cobros, pasarelas de pago y conciliaci\u00F3n."
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1c6",
+    "Nombre": "Facturaci\u00F3n",
+    "Descripcion": "Espacio para facturaci\u00F3n electr\u00F3nica, notas de cr\u00E9dito e informes de impuestos."
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1c7",
+    "Nombre": "Administraci\u00F3n",
+    "Descripcion": "Plataforma de soporte administrativo interno e integraciones de backoffice."
+  }
+]

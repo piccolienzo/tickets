@@ -1,0 +1,17 @@
+[
+  {
+    "Id": "6a41588b25188f6f7f08a1cd",
+    "Nombre": "Ana Mart\u00EDnez",
+    "Email": "ana.martinez@empresa.com"
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1ce",
+    "Nombre": "Diego Fern\u00E1ndez",
+    "Email": "diego.fernandez@empresa.com"
+  },
+  {
+    "Id": "6a41588b25188f6f7f08a1cf",
+    "Nombre": "Sof\u00EDa Castro",
+    "Email": "sofia.castro@empresa.com"
+  }
+]
